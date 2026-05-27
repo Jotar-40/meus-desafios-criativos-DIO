@@ -1,0 +1,1 @@
+Gere um check list de tarefas diárias para vendedores iniciantes, com o objetivo de organizar o planejamento do dia. Considere o seguinte contexto: rotina comercial baseada nas melhores práticas do mercado. O conteúdo deve ter formato de lista simples com até 5 ações. "Evite" ações redundantes
